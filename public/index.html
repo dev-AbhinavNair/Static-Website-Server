@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Simple Static Website</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="https://github.com/">GitHub</a>
+    </nav>
+
+    <div class="container my-5 p-5">
+        <div class="row align-items-center">
+
+
+            <div id="carouselExampleIndicators" class="carousel slide col-12 col-md-4 text-center mb-4 mb-md-0">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="media/profile.jpg" class="img-fluid corners" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="media/profile.jpg" class="img-fluid corners" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="media/profile.jpg" class="mg-fluid corners" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            
+            <div class="col-12 col-md-4 border border-dark bg-dedo">
+                <h2>Welcome to my Protfolio.</h2>
+                <ul class="list-unstyled mt-4 mx-2 px-2 ">
+                    <li>
+                        <h4>My Skills:</h4>
+                        <ul class="p-0 m-0 flex-wrap d-flex justify-content-start ">
+                            <li class="btn btn-secondary m-1">HTML &amp; CSS</li>
+                            <li class="btn btn-secondary m-1">BootStrap</li>
+                            <li class="btn btn-secondary m-1">Java</li>
+                            <li class="btn btn-secondary m-1">JavaScript</li>
+                            <li class="btn btn-secondary m-1">Mongo DB</li>
+                            <li class="btn btn-secondary m-1">React</li>
+                            <li class="btn btn-secondary m-1">Node JS</li>
+                            <li class="btn btn-secondary m-1">Express JS</li>
+                            <li class="btn btn-secondary m-1">Media Quary</li>
+                            <li class="btn btn-secondary m-1">C programming</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
